@@ -5,8 +5,8 @@
 #include <fstream>
 #include <iostream>
 
-#include "../Member1/UserManager.h"
-#include "../common/Utils.h"
+#include "UserManager.h"
+#include "Utils.h"
 
 DepartmentTree::DepartmentTree()
 {

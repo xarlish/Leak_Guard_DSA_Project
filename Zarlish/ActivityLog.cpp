@@ -3,7 +3,7 @@
 #include <fstream>
 #include <iostream>
 
-#include "../common/Utils.h"
+#include "Utils.h"
 #include "SimpleSorts.h"
 
 ActivityLog::ActivityLog()

@@ -2,7 +2,7 @@
 
 #include "AccessControl.h"
 
-#include "../Member1/UserManager.h"
+#include "UserManager.h"
 #include "ActivityLog.h"
 
 bool AccessControl::checkAccess(const User& user, const Document& doc)

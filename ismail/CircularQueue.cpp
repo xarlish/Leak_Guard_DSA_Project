@@ -1,5 +1,3 @@
-// CircularQueue.cpp - Member 3 (M. Ismail Ahmed)
-
 #include "CircularQueue.h"
 
 CircularQueue::CircularQueue()

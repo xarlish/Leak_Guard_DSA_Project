@@ -11,7 +11,7 @@
 #include <string>
 #include <vector>
 
-#include "../common/Models.h"
+#include "Models.h"
 
 // Sorts log entries by document ID. Entries with the same document ID keep
 // their time order (insertion sort is "stable").

@@ -21,7 +21,7 @@
 #include <string>
 #include <vector>
 
-#include "../common/Models.h"
+#include "Models.h"
 
 class UserManager;
 
