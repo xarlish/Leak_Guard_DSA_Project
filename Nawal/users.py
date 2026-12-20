@@ -1,4 +1,3 @@
-# users.py -  (Nawal Aamer)
 # Feature 1: list, search and delete users (Admin).
 
 import tkinter as tk
