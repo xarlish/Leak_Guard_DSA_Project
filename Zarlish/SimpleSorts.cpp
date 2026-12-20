@@ -1,6 +1,6 @@
 #include "SimpleSorts.h"
 
-#include "Utils.h"
+#include "../common/Utils.h"
 
 // Insertion sort:
 // Take the entries one by one and slide each one left until the entry before

@@ -1,4 +1,3 @@
-// DepartmentTree.cpp - Member 2 (Zarlish Nazzad)
 
 #include "DepartmentTree.h"
 
@@ -6,7 +5,7 @@
 #include <iostream>
 
 #include "UserManager.h"
-#include "Utils.h"
+#include "../common/Utils.h"
 
 DepartmentTree::DepartmentTree()
 {

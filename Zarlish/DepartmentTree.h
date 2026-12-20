@@ -1,4 +1,3 @@
-// DepartmentTree.h - Member 2 (Zarlish Nazzad)
 // Feature 3: Department Hierarchy.
 //
 // Our own GENERAL tree:  Organization -> Department -> (Sub-department) -> Employee
@@ -21,7 +20,7 @@
 #include <string>
 #include <vector>
 
-#include "Models.h"
+#include "../common/Models.h"
 
 class UserManager;
 

@@ -1,9 +1,8 @@
-// EmployeeActions.cpp - Member 2 (Zarlish Nazzad)
 
 #include "EmployeeActions.h"
 
-#include "../Member1/DocumentManager.h"
-#include "../Member1/UserManager.h"
+#include "../Nawal/DocumentManager.h"
+#include "../Nawal/UserManager.h"
 #include "../ismail/LeakInvestigator.h"
 #include "../ismail/LeakMonitor.h"
 #include "../ismail/LeakTracingGraph.h"

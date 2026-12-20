@@ -1,4 +1,3 @@
-// EmployeeActions.h - Member 2 (Zarlish Nazzad)
 // Feature 4: Employee Document Actions.
 //
 // View / copy / download: allowed only after the access check. A refused

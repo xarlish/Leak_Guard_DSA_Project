@@ -1,4 +1,3 @@
-// ActivityLog.h - Member 2 (Zarlish Nazzad)
 // Feature 5: Activity Logging.
 //
 // Data structure: std::forward_list (a singly linked list).
@@ -15,7 +14,7 @@
 #include <string>
 #include <vector>
 
-#include "Models.h"
+#include "../common/Models.h"
 
 class ActivityLog
 {

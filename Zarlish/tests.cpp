@@ -7,10 +7,10 @@
 #include <string>
 #include <vector>
 
-#include "../src/Member1/DocumentBST.h"
-#include "../src/Member1/DocumentManager.h"
-#include "../src/Member1/MergeSort.h"
-#include "../src/Member1/UserManager.h"
+#include "../Nawal/DocumentBST.h"
+#include "../Nawal/DocumentManager.h"
+#include "../Nawal/MergeSort.h"
+#include "../Nawal/UserManager.h"
 #include "AccessControl.h"
 #include "ActivityLog.h"
 #include "DepartmentTree.h"
