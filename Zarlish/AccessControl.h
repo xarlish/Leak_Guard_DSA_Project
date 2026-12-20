@@ -12,7 +12,7 @@
 
 #include <string>
 
-#include "Models.h"
+#include "../common/Models.h"
 
 class ActivityLog;
 class UserManager;
