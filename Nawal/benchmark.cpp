@@ -19,8 +19,8 @@
 #include <string>
 #include <vector>
 
-#include "../src/Member1/DocumentBST.h"
-#include "../src/Member1/DocumentManager.h"
+#include "../src/Nawal/DocumentBST.h"
+#include "../src/Nawal/DocumentManager.h"
 #include "../src/common/Utils.h"
 
 std::ostringstream results;   // everything printed is also saved to the file

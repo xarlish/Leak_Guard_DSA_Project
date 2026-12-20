@@ -1,4 +1,4 @@
-// MergeSort.cpp - Member 1 (Nawal Aamer)
+// MergeSort.cpp -  (Nawal Aamer)
 
 #include "MergeSort.h"
 

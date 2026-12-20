@@ -1,4 +1,4 @@
-// UserManager.h - Member 1 (Nawal Aamer)
+// UserManager.h -  (Nawal Aamer)
 // Feature 1: Registration and Login of Users.
 //
 // Data structures used:

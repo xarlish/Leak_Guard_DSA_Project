@@ -1,4 +1,4 @@
-# login.py - Member 1 (Nawal Aamer)
+# login.py -  (Nawal Aamer)
 # Feature 1: the Log On window. The ID and password are checked by the C++
 # UserManager (hash map lookup + password hash).
 

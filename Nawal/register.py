@@ -1,4 +1,4 @@
-# register.py - Member 1 (Nawal Aamer)
+# register.py -  (Nawal Aamer)
 # Feature 1: register a new user (Admin).
 
 import tkinter as tk

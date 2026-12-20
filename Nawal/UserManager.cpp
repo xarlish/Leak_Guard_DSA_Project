@@ -1,4 +1,4 @@
-// UserManager.cpp - Member 1 (Nawal Aamer)
+// UserManager.cpp -  (Nawal Aamer)
 
 #include "UserManager.h"
 
