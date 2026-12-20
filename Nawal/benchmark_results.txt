@@ -1,0 +1,51 @@
+TIMING EXPERIMENTS  (2026-12-16 04:23)
+
+1. SORTING random numbers
+  n = 1000
+    merge sort      0.141 ms
+    insertion sort  0.071 ms
+    bubble sort     1.520 ms
+    std::sort       0.034 ms  (baseline)
+  n = 10000
+    merge sort      1.639 ms
+    insertion sort  6.062 ms
+    bubble sort     134.365 ms
+    std::sort       0.361 ms  (baseline)
+  n = 100000
+    merge sort      19.180 ms
+    insertion sort  skipped (O(n^2): too slow for this size; run with --full)
+    bubble sort     skipped (O(n^2): too slow for this size; run with --full)
+    std::sort       4.847 ms  (baseline)
+
+2. SEARCH BY ID: BST vs linear search
+  n = 1000  (2000 searches, BST height 21)
+    BST search      0.302 ms
+    linear search   4.530 ms
+  n = 10000  (2000 searches, BST height 30)
+    BST search      0.656 ms
+    linear search   40.301 ms
+  n = 100000  (2000 searches, BST height 38)
+    BST search      0.919 ms
+    linear search   451.741 ms
+
+3. BST SHAPE: sorted vs shuffled insertion order
+  n = 1000
+    sorted IDs:   build 3.706 ms, height 1000  (worst case: a chain)
+    shuffled IDs: build 0.335 ms, height 22
+  n = 10000
+    sorted IDs:   build 414.156 ms, height 10000  (worst case: a chain)
+    shuffled IDs: build 2.987 ms, height 32
+  n = 100000
+    sorted IDs:   skipped (building a chain of this size is O(n^2) and too slow)
+    shuffled IDs: build 44.880 ms, height 39
+
+4. SEARCH BY TITLE: binary search vs linear search
+  n = 1000  (2000 searches)
+    binary search   0.767 ms
+    linear search   36.456 ms
+  n = 10000  (2000 searches)
+    binary search   1.458 ms
+    linear search   384.347 ms
+  n = 100000  (2000 searches)
+    binary search   2.747 ms
+    linear search   8398.182 ms
