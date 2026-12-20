@@ -1,8 +1,7 @@
-// AccessControl.cpp - Member 2 (Zarlish Nazzad)
 
 #include "AccessControl.h"
 
-#include "UserManager.h"
+#include "../Nawal/UserManager.h"
 #include "ActivityLog.h"
 
 bool AccessControl::checkAccess(const User& user, const Document& doc)

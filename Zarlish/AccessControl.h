@@ -1,4 +1,3 @@
-// AccessControl.h - Member 2 (Zarlish Nazzad)
 // Feature 3: Access Control.
 //
 // Access rule: a user may view, copy or download a document only if
